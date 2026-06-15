@@ -1,0 +1,32 @@
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\bin\Debug\net8.0-windows\MiniTC.exe
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\bin\Debug\net8.0-windows\MiniTC.deps.json
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\bin\Debug\net8.0-windows\MiniTC.runtimeconfig.json
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\bin\Debug\net8.0-windows\MiniTC.dll
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\bin\Debug\net8.0-windows\MiniTC.pdb
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\miniTC.Form1.resources
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.csproj.GenerateResource.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.AssemblyInfoInputs.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.AssemblyInfo.cs
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.csproj.CoreCompileInputs.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.dll
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\refint\MiniTC.dll
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.pdb
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\MiniTC.genruntimeconfig.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\projekt 2 na punkty\obj\Debug\net8.0-windows\ref\MiniTC.dll
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\bin\Debug\net8.0-windows\MiniTC.exe
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\bin\Debug\net8.0-windows\MiniTC.deps.json
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\bin\Debug\net8.0-windows\MiniTC.runtimeconfig.json
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\bin\Debug\net8.0-windows\MiniTC.dll
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\bin\Debug\net8.0-windows\MiniTC.pdb
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\miniTC.Form1.resources
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.csproj.GenerateResource.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.AssemblyInfoInputs.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.AssemblyInfo.cs
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.csproj.CoreCompileInputs.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.dll
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\refint\MiniTC.dll
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.pdb
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\MiniTC.genruntimeconfig.cache
+C:\Users\mz10m\OneDrive\Desktop\michal\studia\programowanie obiektowe i graficzne\MiniTC\MiniTC\obj\Debug\net8.0-windows\ref\MiniTC.dll
